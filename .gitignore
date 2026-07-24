@@ -1,0 +1,14 @@
+node_modules/
+.npm-cache/
+data/
+bin/
+*.db
+*.db-shm
+*.db-wal
+*.log
+.env
+.npmrc
+.DS_Store
+design-qa-comparison.png
+design-qa-focused.png
+web-qa-*.png

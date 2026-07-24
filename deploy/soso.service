@@ -1,0 +1,22 @@
+[Unit]
+Description=Soso proxy aggregation control plane
+After=network-online.target sing-box.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+Group=root
+EnvironmentFile=-/etc/soso/soso.env
+ExecStart=/usr/local/bin/soso
+Restart=on-failure
+RestartSec=3
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=full
+ReadWritePaths=/var/lib/soso /etc/sing-box
+
+[Install]
+WantedBy=multi-user.target
